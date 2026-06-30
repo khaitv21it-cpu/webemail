@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sản phẩm — The Beauty Room | Maybelline New York</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="products">
+
+  
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Mở menu"><span></span><span></span></button>
+      <a href="index.html" class="logo"><span class="logo__brand">The Beauty Room</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" data-page="home">Trang chủ</a>
+        <a href="products.html" data-page="products">Sản phẩm</a>
+        <a href="collections.html" data-page="collections">Bộ sưu tập</a>
+        <a href="about.html" data-page="about">Về chúng tôi</a>
+        <a href="contact.html" data-page="contact">Liên hệ</a>
+      </nav>
+      <button class="cart-btn" id="cart-open" aria-label="Giỏ hàng">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M6 6L5 3H2"/></svg>
+        <span class="cart-btn__count" id="cart-count">0</span>
+        <span class="cart-btn__label">Giỏ hàng</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Trang chủ</a> / <span>Sản phẩm</span></nav>
+      <span class="eyebrow">Maybelline New York</span>
+      <h1>Tất cả sản phẩm</h1>
+      <p>10 sản phẩm Maybelline chính hãng — kem nền, phấn phủ, trang điểm mắt, son môi và chăm sóc da. Chọn lọc theo danh mục hoặc thêm vào giỏ hàng ngay.</p>
+    </div>
+  </section>
+
+  <section class="products">
+    <div class="container">
+      <div class="filter-tabs" id="filter-tabs">
+        <button class="filter-tab is-active" data-filter="all">Tất cả</button>
+        <button class="filter-tab" data-filter="Trang điểm mặt">Trang điểm mặt</button>
+        <button class="filter-tab" data-filter="Trang điểm mắt">Trang điểm mắt</button>
+        <button class="filter-tab" data-filter="Son môi">Son môi</button>
+        <button class="filter-tab" data-filter="Chăm sóc da">Chăm sóc da</button>
+      </div>
+      <div class="products__grid" id="products-grid"></div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Cần tư vấn chọn sản phẩm?</h2>
+      <p>Đội ngũ The Beauty Room sẵn sàng gợi ý combo phù hợp tông da và phong cách của bạn.</p>
+      <a href="contact.html" class="btn btn--white">Liên hệ tư vấn</a>
+      <a href="collections.html" class="btn btn--ghost" style="color:#fff;border-color:rgba(255,255,255,0.4)">Xem bộ sưu tập</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="logo__brand">The Beauty Room</span>
+        <p>Đại lý chính thức Maybelline New York — nơi vẻ đẹp được tôn vinh.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Liên kết</h4>
+        <a href="index.html">Trang chủ</a>
+        <a href="products.html">Sản phẩm</a>
+        <a href="collections.html">Bộ sưu tập</a>
+        <a href="about.html">Về chúng tôi</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Liên hệ</h4>
+        <p>123 Nguyễn Huệ, Q.1, TP.HCM</p>
+        <p>Hotline: <a href="tel:0901234567">0901 234 567</a></p>
+      </div>
+      <div class="footer__newsletter">
+        <h4>Nhận ưu đãi</h4>
+        <p>Đăng ký để nhận tin khuyến mãi mới nhất.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Email của bạn" required>
+          <button type="submit" class="btn btn--navy btn--sm">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom"><div class="container"><p>&copy; 2026 The Beauty Room. All rights reserved.</p></div></div>
+  </footer>
+
+  <div class="modal" id="product-modal" aria-hidden="true">
+    <div class="modal__overlay"></div>
+    <div class="modal__dialog" role="dialog">
+      <button class="modal__close" aria-label="Đóng">&times;</button>
+      <div class="modal__body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-drawer__overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer__panel">
+      <div class="cart-drawer__header"><h2>Giỏ hàng <span id="cart-drawer-count">(0)</span></h2><button class="cart-drawer__close" id="cart-close">&times;</button></div>
+      <div class="cart-drawer__body" id="cart-items"></div>
+      <div class="cart-drawer__footer" id="cart-footer">
+        <div class="cart-drawer__subtotal"><span>Tạm tính</span><strong id="cart-subtotal">0đ</strong></div>
+        <p class="cart-drawer__note">Miễn phí ship cho đơn từ 300.000đ</p>
+        <button class="btn btn--navy btn--full" id="cart-checkout">Thanh toán</button>
+        <button class="btn btn--ghost btn--full" id="cart-continue">Tiếp tục mua sắm</button>
+      </div>
+    </aside>
+  </div>
+  <div class="toast" id="toast"></div>
+  <button class="back-top" id="back-top" aria-label="Lên đầu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/products-page.js"></script>
+</body>
+</html>

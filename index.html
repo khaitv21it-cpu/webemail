@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Beauty Room — Maybelline New York</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+ 
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <button class="nav-toggle" aria-label="Mở menu" id="nav-toggle"><span></span><span></span></button>
+      <a href="index.html" class="logo"><span class="logo__brand">The Beauty Room</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" data-page="home">Trang chủ</a>
+        <a href="products.html" data-page="products">Sản phẩm</a>
+        <a href="collections.html" data-page="collections">Bộ sưu tập</a>
+        <a href="about.html" data-page="about">Về chúng tôi</a>
+        <a href="contact.html" data-page="contact">Liên hệ</a>
+      </nav>
+      <button class="cart-btn" id="cart-open" aria-label="Giỏ hàng">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M6 6L5 3H2"/></svg>
+        <span class="cart-btn__count" id="cart-count">0</span>
+        <span class="cart-btn__label">Giỏ hàng</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero__slides" id="hero-slides">
+      <div class="hero__slide is-active">
+        <div class="hero__bg"><img src="images/hero/1.jpg" alt="" loading="eager"></div>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <span class="eyebrow">Maybelline New York</span>
+          <h1>Nâng tầm vẻ đẹp<br>của bạn</h1>
+          <p>Mỹ phẩm chính hãng — trang điểm tự nhiên, rạng rỡ suốt ngày dài tại The Beauty Room.</p>
+          <a href="collections.html" class="btn btn--white">Khám phá bộ sưu tập</a>
+        </div>
+      </div>
+      <div class="hero__slide">
+        <div class="hero__bg"><img src="images/collections/face.jpg" alt="" loading="lazy"></div>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <span class="eyebrow">Bộ sưu tập 2026</span>
+          <h1>Vẻ đẹp tự nhiên<br>không giới hạn</h1>
+          <p>10+ phong cách trang điểm được tuyển chọn bởi chuyên gia làm đẹp.</p>
+          <a href="collections.html" class="btn btn--white">Xem bộ sưu tập</a>
+        </div>
+      </div>
+      <div class="hero__slide">
+        <div class="hero__bg"><img src="images/collections/festival.jpg" alt="" loading="lazy"></div>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <span class="eyebrow">Ưu đãi đặc biệt</span>
+          <h1>Giảm 15%<br>đơn đầu tiên</h1>
+          <p>Nhập mã <strong>BEAUTY15</strong> khi thanh toán. Áp dụng toàn bộ sản phẩm Maybelline.</p>
+          <a href="products.html" class="btn btn--white">Mua sắm ngay</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__dots" id="hero-dots"></div>
+    <button class="hero__arrow hero__arrow--prev" id="hero-prev" aria-label="Trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 18l-6-6 6-6"/></svg></button>
+    <button class="hero__arrow hero__arrow--next" id="hero-next" aria-label="Sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18l6-6-6-6"/></svg></button>
+  </section>
+
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>✦ Chính hãng 100%</span><span>✦ Giao hàng 24–48h</span><span>✦ Đổi trả trong 7 ngày</span><span>✦ Tư vấn miễn phí</span>
+      <span>✦ Chính hãng 100%</span><span>✦ Giao hàng 24–48h</span><span>✦ Đổi trả trong 7 ngày</span><span>✦ Tư vấn miễn phí</span>
+    </div>
+  </div>
+
+  <section class="home-intro">
+    <div class="container">
+      <span class="eyebrow">The Beauty Room</span>
+      <h2 class="section-title">Đại lý chính thức Maybelline New York</h2>
+      <p>Chúng tôi tin rằng mỗi người phụ nữ đều xứng đáng với những sản phẩm làm đẹp chất lượng cao. The Beauty Room mang đến trải nghiệm mua sắm sang trọng, tư vấn chuyên nghiệp và bộ sưu tập Maybelline được tuyển chọn kỹ lưỡng — từ lớp nền căng bóng đến đôi môi bám màu cả ngày.</p>
+      <a href="about.html" class="btn btn--navy">Tìm hiểu thêm</a>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <h4>Chính hãng</h4>
+        <p>Nhập khẩu từ kênh phân phối Maybelline chính thức</p>
+      </div>
+      <div class="feature-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        <h4>Giao nhanh</h4>
+        <p>24h nội thành HCM, 2–3 ngày toàn quốc</p>
+      </div>
+      <div class="feature-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        <h4>Tư vấn 24/7</h4>
+        <p>Hotline &amp; Zalo hỗ trợ chọn sản phẩm phù hợp</p>
+      </div>
+      <div class="feature-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+        <h4>Đóng gói quà</h4>
+        <p>Hộp quà cao cấp miễn phí cho mọi đơn hàng</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="preview-collections">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Curated Collections</span>
+        <h2 class="section-title">Bộ sưu tập nổi bật</h2>
+      </div>
+      <div class="categories__grid">
+        <a href="collections.html" class="cat-block">
+          <img src="images/collections/face.jpg" alt="Trang điểm mặt" loading="lazy">
+          <span class="cat-block__label">Flawless Base</span>
+        </a>
+        <a href="collections.html" class="cat-block">
+          <img src="images/collections/eyes.jpg" alt="Trang điểm mắt" loading="lazy">
+          <span class="cat-block__label">Eye Couture</span>
+        </a>
+        <a href="collections.html" class="cat-block">
+          <img src="images/collections/lips.jpg" alt="Son môi" loading="lazy">
+          <span class="cat-block__label">Velvet Lips</span>
+        </a>
+        <a href="collections.html" class="cat-block">
+          <img src="images/collections/skincare.jpg" alt="Chăm sóc da" loading="lazy">
+          <span class="cat-block__label">Skin First</span>
+        </a>
+      </div>
+      <div class="preview-link">
+        <a href="collections.html" class="btn btn--navy">Xem tất cả bộ sưu tập</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="carousel-section">
+    <div class="container">
+      <div class="section-head section-head--left">
+        <span class="eyebrow">Bán chạy nhất</span>
+        <h2 class="section-title">Sản phẩm nổi bật</h2>
+      </div>
+      <div class="carousel-wrap">
+        <button class="carousel-arrow carousel-arrow--prev" id="carousel-prev" aria-label="Trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <div class="carousel" id="bestseller-carousel"></div>
+        <button class="carousel-arrow carousel-arrow--next" id="carousel-next" aria-label="Sau"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+      <div class="preview-link" style="margin-top:32px">
+        <a href="products.html" class="btn btn--ghost">Xem đủ 10 sản phẩm Maybelline</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="spotlight">
+    <div class="spotlight__bg" style="background-image:url('images/hero/2.jpg')"></div>
+    <div class="spotlight__card">
+      <span class="eyebrow">Signature Look</span>
+      <h2>Luminous Glow Collection</h2>
+      <p>Combo kem nền bắt sáng + kem lót se lỗ chân lông + phấn phủ kiềm dầu — lớp nền mướt mịn suốt 12 giờ, không cakey.</p>
+      <a href="collections.html" class="btn btn--navy">Khám phá bộ sưu tập</a>
+    </div>
+  </section>
+
+  <section class="blog-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Beauty Tips</span>
+        <h2 class="section-title">Mẹo làm đẹp từ chuyên gia</h2>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card">
+          <div class="blog-card__img"><img src="images/collections/face.jpg" alt="Kem nền" loading="lazy"></div>
+          <div class="blog-card__body">
+            <span class="blog-card__date">Tháng 6, 2026</span>
+            <h3>5 bước lớp nền bền 12 giờ</h3>
+            <p>Kem lót → kem nền → che khuyết điểm → phấn phủ. Bí quyết giữ lớp trang điểm tươi tắn cả ngày dài.</p>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-card__img"><img src="images/collections/romance.jpg" alt="Trang điểm mắt" loading="lazy"></div>
+          <div class="blog-card__body">
+            <span class="blog-card__date">Tháng 5, 2026</span>
+            <h3>Smoky eyes cho người mới</h3>
+            <p>Dùng bảng mắt tông nâu, blend nhẹ từ đuôi mắt vào. Kết hợp mascara Colossal để hoàn thiện.</p>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-card__img"><img src="images/collections/lips.jpg" alt="Son môi" loading="lazy"></div>
+          <div class="blog-card__body">
+            <span class="blog-card__date">Tháng 4, 2026</span>
+            <h3>Chọn son bám màu đúng cách</h3>
+            <p>SuperStay Ink cho dịp quan trọng, Sensational Matte cho hằng ngày. Cách viền môi không lem.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Khách hàng nói gì</span>
+        <h2 class="section-title">Đánh giá</h2>
+      </div>
+      <div class="testimonials__grid">
+        <blockquote class="testimonial">
+          <p class="testimonial__quote">"Không gian cửa hàng sang trọng, nhân viên tư vấn nhiệt tình. Kem nền Maybelline lên da cực đẹp, không nặng mặt."</p>
+          <footer><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80" alt=""><div><strong>Minh Anh</strong><span>TP. Hồ Chí Minh</span></div></footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p class="testimonial__quote">"Bộ sưu tập Velvet Lips gợi ý rất hay — son SuperStay bám cả ngày, ăn uống không lem. Mua online giao nhanh."</p>
+          <footer><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt=""><div><strong>Lan Phương</strong><span>Hà Nội</span></div></footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p class="testimonial__quote">"Mascara Colossal cong mi siêu đẹp. Thích nhất là được tư vấn qua Zalo trước khi đến cửa hàng."</p>
+          <footer><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&q=80" alt=""><div><strong>Thu Hà</strong><span>Đà Nẵng</span></div></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="promo" id="promo">
+    <div class="container promo__inner">
+      <div class="promo__text">
+        <span class="eyebrow">Ưu đãi thành viên mới</span>
+        <h2>Giảm <em>15%</em> đơn hàng đầu tiên</h2>
+        <p>Áp dụng toàn bộ sản phẩm Maybelline. Miễn phí gói quà cao cấp.</p>
+      </div>
+      <div class="promo__code-wrap">
+        <span>Mã ưu đãi</span>
+        <code id="promo-code">BEAUTY15</code>
+        <button class="btn btn--navy btn--sm" id="copy-code">Sao chép mã</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="logo__brand">The Beauty Room</span>
+        <p>Đại lý chính thức Maybelline New York — nơi vẻ đẹp được tôn vinh.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <h4>Liên kết</h4>
+        <a href="products.html">Sản phẩm</a>
+        <a href="collections.html">Bộ sưu tập</a>
+        <a href="about.html">Về chúng tôi</a>
+        <a href="contact.html">Liên hệ</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Liên hệ</h4>
+        <p>123 Nguyễn Huệ, Q.1, TP.HCM</p>
+        <p>Hotline: <a href="tel:0901234567">0901 234 567</a></p>
+        <p>Email: <a href="mailto:contact@thebeautyroom.vn">contact@thebeautyroom.vn</a></p>
+      </div>
+      <div class="footer__newsletter">
+        <h4>Nhận ưu đãi</h4>
+        <p>Đăng ký để nhận tin khuyến mãi mới nhất.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Email của bạn" required>
+          <button type="submit" class="btn btn--navy btn--sm">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom"><div class="container"><p>&copy; 2026 The Beauty Room. All rights reserved.</p></div></div>
+  </footer>
+
+  <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-drawer__overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer__panel">
+      <div class="cart-drawer__header"><h2>Giỏ hàng <span id="cart-drawer-count">(0)</span></h2><button class="cart-drawer__close" id="cart-close">&times;</button></div>
+      <div class="cart-drawer__body" id="cart-items"></div>
+      <div class="cart-drawer__footer" id="cart-footer">
+        <div class="cart-drawer__subtotal"><span>Tạm tính</span><strong id="cart-subtotal">0đ</strong></div>
+        <p class="cart-drawer__note">Miễn phí ship cho đơn từ 300.000đ</p>
+        <button class="btn btn--navy btn--full" id="cart-checkout">Thanh toán</button>
+        <button class="btn btn--ghost btn--full" id="cart-continue">Tiếp tục mua sắm</button>
+      </div>
+    </aside>
+  </div>
+  <div class="toast" id="toast"></div>
+  <button class="back-top" id="back-top" aria-label="Lên đầu trang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bộ sưu tập — The Beauty Room</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="collections">
+
+  
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Mở menu"><span></span><span></span></button>
+      <a href="index.html" class="logo"><span class="logo__brand">The Beauty Room</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" data-page="home">Trang chủ</a>
+        <a href="products.html" data-page="products">Sản phẩm</a>
+        <a href="collections.html" data-page="collections">Bộ sưu tập</a>
+        <a href="about.html" data-page="about">Về chúng tôi</a>
+        <a href="contact.html" data-page="contact">Liên hệ</a>
+      </nav>
+      <button class="cart-btn" id="cart-open" aria-label="Giỏ hàng">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        <span class="cart-btn__count" id="cart-count">0</span>
+        <span class="cart-btn__label">Giỏ hàng</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Trang chủ</a> / <span>Bộ sưu tập</span></nav>
+      <span class="eyebrow">Curated by The Beauty Room</span>
+      <h1>Bộ sưu tập</h1>
+      <p>Mỗi bộ sưu tập là một câu chuyện trang điểm — từ nền tảng căng bóng đến đôi môi quyến rũ. Khám phá phong cách phù hợp với bạn.</p>
+    </div>
+  </section>
+
+  <div class="container collections-intro">
+    <p>Chúng tôi phối hợp các sản phẩm Maybelline bán chạy nhất thành từng layout hoàn chỉnh — giúp bạn dễ dàng tạo look chuyên nghiệp dù là người mới bắt đầu hay đã quen trang điểm hằng ngày.</p>
+  </div>
+
+  <section class="collection-featured">
+    <div class="collection-featured__bg" style="background-image:url('images/hero/2.jpg')"></div>
+    <div class="collection-featured__content">
+      <span class="eyebrow">Signature Collection</span>
+      <h2>Luminous Glow — Ánh sáng tự nhiên</h2>
+      <p>Combo kem nền bắt sáng, kem lót se lỗ chân lông và phấn phủ kiềm dầu — cho lớp nền mướt mịn suốt cả ngày, không cakey.</p>
+      <a href="products.html" class="btn btn--white">Mua bộ sưu tập</a>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">The Beauty Edit</span>
+      <h2 class="section-title">10 phong cách được yêu thích</h2>
+    </div>
+
+    <div class="collections-grid">
+
+      <article class="collection-card">
+        <div class="collection-card__img"><img src="images/collections/face.jpg" alt="Flawless Base" loading="lazy"></div>
+        <div class="collection-card__body">
+          <div class="collection-card__tags"><span>Trang điểm mặt</span><span>Hằng ngày</span></div>
+          <h3>Flawless Base</h3>
+          <p>Lớp nền hoàn hảo với kem nền Super Stay Lumi-Matte, kem lót Baby Skin và phấn phủ Fit Me — che phủ mịn, kiềm dầu 12 giờ.</p>
+          <a href="products.html" class="collection-card__link">Khám phá <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="collection-card">
+        <div class="collection-card__img"><img src="images/collections/eyes.jpg" alt="Eye Couture" loading="lazy"></div>
+        <div class="collection-card__body">
+          <div class="collection-card__tags"><span>Trang điểm mắt</span><span>Dự tiệc</span></div>
+          <h3>Eye Couture</h3>
+          <p>Bảng mắt The Nudes, mascara Colossal chống nước và chuốt chân mày Brow Drama — đôi mắt sắc nét, cuốn hút.</p>
+          <a href="products.html" class="collection-card__link">Khám phá <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="collection-card">
+        <div class="collection-card__img"><img src="images/collections/lips.jpg" alt="Velvet Lips" loading="lazy"></div>
+        <div class="collection-card__body">
+          <div class="collection-card__tags"><span>Son môi</span><span>Lâu trôi</span></div>
+          <h3>Velvet Lips</h3>
+          <p>Son kem SuperStay Ink bám 16 giờ kết hợp Sensational Liquid Matte — đôi môi mềm mịn, không lem, không khô.</p>
+          <a href="products.html" class="collection-card__link">Khám phá <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="collection-card">
+        <div class="collection-card__img"><img src="images/collections/skincare.jpg" alt="Skin First" loading="lazy"></div>
+        <div class="collection-card__body">
+          <div class="collection-card__tags"><span>Chăm sóc</span><span>Tối giản</span></div>
+          <h3>Skin First</h3>
+          <p>Nước tẩy trang mắt môi mini 40ml — làm sạch mascara chống nước và son lì nhẹ nhàng, không cần chà xát.</p>
+          <a href="products.html" class="collection-card__link">Khám phá <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="collection-card">
+        <div class="collection-card__img"><img src="images/collections/office.jpg" alt="Office Chic" loading="lazy"></div>
+        <div class="collection-card__body">
+          <div class="collection-card__tags"><span>Công sở</span><span>Tự nhiên</span></div>
+          <h3>Office Chic</h3>
+          <p>Look thanh lịch cho ngày làm việc: nền nhẹ, má hồng Fit Me Mono Blush và son nude SuperStay — chuyên nghiệp, không quá đậm.</p>
+          <a href="products.html" class="collection-card__link">Khám phá <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="collection-card">
+        <div class="collection-card__img"><img src="images/collections/glam.jpg" alt="Date Night Glam" loading="lazy"></div>
+        <div class="collection-card__body">
+          <div class="collection-card__tags"><span>Tối</span><span>Gợi cảm</span></div>
+          <h3>Date Night Glam</h3>
+          <p>Smoky eyes với palette nâu, mi cong Colossal và môi đỏ đậm SuperStay Ink — quyến rũ từ ánh nhìn đầu tiên.</p>
+          <a href="products.html" class="collection-card__link">Khám phá <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="collection-card">
+        <div class="collection-card__img"><img src="images/collections/face.jpg" alt="No-Makeup Makeup" loading="lazy"></div>
+        <div class="collection-card__body">
+          <div class="collection-card__tags"><span>Tự nhiên</span><span>Minimal</span></div>
+          <h3>No-Makeup Makeup</h3>
+          <p>Trang điểm “như không” — kem lót trong suốt, phấn phủ mỏng và má hồng nhẹ. Da đẹp thật, không lộ lớp nền.</p>
+          <a href="products.html" class="collection-card__link">Khám phá <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="collection-card">
+        <div class="collection-card__img"><img src="images/collections/festival.jpg" alt="Festival Ready" loading="lazy"></div>
+        <div class="collection-card__body">
+          <div class="collection-card__tags"><span>Sự kiện</span><span>Bền màu</span></div>
+          <h3>Festival Ready</h3>
+          <p>Chống mồ hôi, chống nước toàn diện — mascara Colossal, son SuperStay và phấn phủ cố định lớp nền suốt ngày dài.</p>
+          <a href="products.html" class="collection-card__link">Khám phá <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="collection-card">
+        <div class="collection-card__img"><img src="images/collections/romance.jpg" alt="Soft Romance" loading="lazy"></div>
+        <div class="collection-card__body">
+          <div class="collection-card__tags"><span>Hồng</span><span>Nữ tính</span></div>
+          <h3>Soft Romance</h3>
+          <p>Tông hồng ấm trên mắt và má, son kem hồng đào Sensational Matte — ngọt ngào, dịu dàng như sương mai.</p>
+          <a href="products.html" class="collection-card__link">Khám phá <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <section class="collection-tips">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Beauty Guide</span>
+        <h2 class="section-title">Cách chọn bộ sưu tập phù hợp</h2>
+      </div>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <h4>Xác định dịp sử dụng</h4>
+          <p>Đi làm chọn Office Chic hoặc No-Makeup; dự tiệc chọn Date Night Glam hoặc Eye Couture. Mỗi bộ đã được phối sẵn theo mức độ trang điểm.</p>
+        </div>
+        <div class="tip-card">
+          <h4>Phù hợp loại da</h4>
+          <p>Da dầu ưu tiên Flawless Base với phấn phủ kiềm dầu. Da khô chọn Luminous Glow với kem nền bắt sáng và kem lót dưỡng ẩm.</p>
+        </div>
+        <div class="tip-card">
+          <h4>Bắt đầu từ cơ bản</h4>
+          <p>Người mới nên bắt đầu với Skin First + Flawless Base. Khi đã quen, thêm Velvet Lips và Eye Couture để hoàn thiện look.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Sẵn sàng tạo look của riêng bạn?</h2>
+      <p>Chọn sản phẩm từ bộ sưu tập yêu thích hoặc nhắn Zalo để được tư vấn miễn phí.</p>
+      <a href="products.html" class="btn btn--white">Xem sản phẩm</a>
+      <a href="contact.html" class="btn btn--ghost" style="color:#fff;border-color:rgba(255,255,255,0.4)">Liên hệ tư vấn</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand"><span class="logo__brand">The Beauty Room</span><p>Đại lý chính thức Maybelline New York.</p></div>
+      <div class="footer__links"><h4>Liên kết</h4><a href="index.html">Trang chủ</a><a href="products.html">Sản phẩm</a><a href="about.html">Về chúng tôi</a></div>
+      <div class="footer__contact"><h4>Liên hệ</h4><p>Hotline: <a href="tel:0901234567">0901 234 567</a></p></div>
+      <div class="footer__newsletter"><h4>Nhận ưu đãi</h4><form class="newsletter-form" id="newsletter-form"><input type="email" placeholder="Email" required><button type="submit" class="btn btn--navy btn--sm">Đăng ký</button></form></div>
+    </div>
+    <div class="footer__bottom"><div class="container"><p>&copy; 2026 The Beauty Room.</p></div></div>
+  </footer>
+
+  <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-drawer__overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer__panel">
+      <div class="cart-drawer__header"><h2>Giỏ hàng <span id="cart-drawer-count">(0)</span></h2><button class="cart-drawer__close" id="cart-close">&times;</button></div>
+      <div class="cart-drawer__body" id="cart-items"></div>
+      <div class="cart-drawer__footer" id="cart-footer">
+        <div class="cart-drawer__subtotal"><span>Tạm tính</span><strong id="cart-subtotal">0đ</strong></div>
+        <button class="btn btn--navy btn--full" id="cart-checkout">Thanh toán</button>
+        <button class="btn btn--ghost btn--full" id="cart-continue">Tiếp tục mua sắm</button>
+      </div>
+    </aside>
+  </div>
+  <div class="toast" id="toast"></div>
+  <button class="back-top" id="back-top" aria-label="Lên đầu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/layout.js"></script>
+</body>
+</html>
